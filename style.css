@@ -1,0 +1,294 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.sky {
+    width: 1350px;
+    position: relative;
+    height: 270px;
+}
+.houses {
+    position:absolute;
+    width: 1350px;
+    top: 5px;
+    left: 2px;
+}
+.green {
+    background-color: green;
+    padding: 10px;
+}
+.bird {
+position: absolute;
+width: 200px;
+right: 120px;
+} 
+
+.road {
+    width: 100%;
+    position: relative;
+    height:170px;
+}
+.black {
+    background-color: black;
+    padding: 20px;
+}
+.road1 {
+    position: absolute;
+    width: 100%;
+    height:130px ;
+    
+}
+.street1 {
+    width: 100px;
+    position:absolute ;
+    left: 200px;
+    top: 310px;
+    z-index: 3;
+}
+.street2 {
+    width: 180px;
+    position: absolute;
+    left: 120px;
+    top: 300px;
+    z-index: 3;
+}
+.street3 {
+    width: 100px;
+    position:absolute ;
+    left: 600px;
+    top: 310px;
+    z-index: 3;
+}
+.street4 {
+    width: 100px;
+    position:absolute ;
+    top: 310px;
+    left: 900px;
+    z-index: 3;
+}
+.street5 {
+    width: 50px;
+    position:absolute ;
+}
+.street6 {
+    width: 180px;
+    position: absolute;
+    top: 300px;
+    left: 1200px;
+    z-index: 3;
+}
+
+.helicopter {
+    width: 300px;
+    top: 40px;
+    position: absolute;
+}
+.helicopter {
+    animation-name: helicopter;
+    animation-duration: 4.5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes helicopter {
+    from{ 
+        transform :translate(1600px,0px);    
+    }
+to{
+    transform :translate(-300px, 0px)
+}
+} 
+
+.aeroplane {
+    width: 300px;
+    top: 10px;
+    position: absolute;
+}
+.aeroplane {
+    animation-name: aeroplane;
+    animation-duration: 3.5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes aeroplane {
+    from{ 
+        transform :translate(6000px,0px);    
+    }
+to{
+    transform :translate(-200px, 0px)
+}
+} 
+.car {
+    width: 200px;
+    top: 450px;
+    position: absolute;
+}
+.car {
+    animation-name: car;
+    animation-duration: 2.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes car {
+    from{ 
+        transform :translate(-300px, 0px)
+    }
+    to{
+        transform :translate(1600px,0px);    
+}
+}
+.police {
+    width: 200px;
+    top: 530px;
+    position: absolute;
+}
+.police {
+    animation-name: police;
+    animation-duration: 8.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes police {
+    from{ 
+        transform :translate(-300px, 0px)
+    }
+    to{
+        transform :translate(1600px,0px);    
+}
+}
+.truck {
+    width: 200px;
+    top: 280px;
+    position: absolute;
+    z-index: 2;
+}
+.truck {
+    animation-name: truck;
+    animation-duration: 3.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes truck {
+    from{ 
+        transform :translate(5000px,0px);    
+    }
+    to{
+        transform :translate(-300px, 0px)
+}
+}
+.man {
+    width: 150px;
+    top: 99px;
+    position: absolute;
+}
+.man {
+    animation-name: man;
+    animation-duration: 8.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes man {
+    from{ 
+        transform :translate(1600px,0px);    
+    }
+    to{
+        transform :translate(-300px, 0px)
+}
+}
+.man2 {
+    width: 150px;
+    top: 99px;
+    position: absolute;
+}
+.man2 {
+    animation-name: man2;
+    animation-duration: 8.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes man2 {
+    from{ 
+        transform :translate(-300px, 0px)
+    }
+    to{
+        transform :translate(1600px,0px);    
+}
+}
+.bicycle {
+    width: 120px;
+    top: 450px;
+    position: absolute;
+}
+.bicycle {
+    animation-name: bicycle;
+    animation-duration: 3.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes bicycle {
+    from{ 
+        transform :translate(-300px, 0px)
+    }
+    to{
+        transform :translate(1600px,0px);    
+}
+}
+.moto {
+    width: 150px;
+    top: 200px;
+    position: absolute;
+    z-index: 3;
+}
+.moto {
+    animation-name: moto;
+    animation-duration: 4.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes moto {
+    from{ 
+        transform :translate(1600px,0px);    
+    }
+    to{
+        transform :translate(-300px, 0px)
+}
+}
+.car3 {
+    width: 150px;
+    top: 400px;
+    position: absolute;
+}
+.car3 {
+    animation-name: car3;
+    animation-duration: 3.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes car3 {
+    from{ 
+        transform :translate(-300px, 0px)
+    }
+    to{
+        transform :translate(1600px,0px);    
+}
+}
+.car4 {
+    width: 150px;
+    top: 200px;
+    position: absolute;
+    z-index: 2;
+}
+.car4 {
+    animation-name: car4;
+    animation-duration: 7.0s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes car4 {
+    from{ 
+        transform :translate(1600px,0px);    
+}
+to{
+    transform :translate(-300px, 0px)
+    }
+}
